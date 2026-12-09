@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#efeee6">
   <title>Refleksijas kartītes | Mentor Latvia</title>
   <meta name="description" content="Mentor Latvia refleksijas kartītes jauniešu noslēguma nodarbībai.">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="game.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="game.js?v=3" defer></script>
 </head>
 <body>
   <main>
@@ -19,22 +19,29 @@
     <h1>Refleksijas kartītes</h1>
     <p id="announcement" class="visually-hidden" role="status" aria-atomic="true"></p>
 
-    <section id="instruction" aria-label="Spēles instrukcija">
-      <img class="card instruction-image" src="instruction.png" alt="" width="776" height="1100">
-      <details>
-        <summary>Lasīt instrukciju lielākā tekstā</summary>
-        <article class="card instruction-text">
-          <h2>Kā izmantot “Refleksijas kartītes”</h2>
-          <p>Kartītes paredzētas noslēguma nodarbībai, lai jauniešiem būtu iespēja vieglā un strukturētā veidā pārdomāt programmā iegūto pieredzi. Savukārt mentoriem tās palīdzēs drošā veidā noslēgt programmu.</p>
-          <h3>Kartīšu izmantošanas veidi</h3>
-          <ol>
-            <li><strong>Individuālā refleksija</strong><br>Katrs jaunietis izvelk vienu kartīti un, ja vēlas, īsi atbild uz jautājumu.</li>
-            <li><strong>Kopīgais jautājums</strong><br>Grupa atbild uz vienu kopīgu jautājumu, kuru izvēlas mentors vai kāds no jauniešiem, izvelkot kartīti.</li>
-            <li><strong>Brīvā izvēle</strong><br>Kartītes tiek izliktas redzamā vietā, un katrs jaunietis izvēlas jautājumu, kas viņu konkrētajā brīdī uzrunā visvairāk.</li>
-            <li><strong>Simboliskā refleksija</strong><br>Ja jaunietim grūti formulēt domas vārdos, aicini izmantot simboliskos jautājumus (laikapstākļi, krāsa, priekšmets, vārds).</li>
-          </ol>
-          <p class="reminder"><strong>Atceries! Dalīšanās ir brīvprātīga.</strong><br>Jaunietis var atbildēt ar vienu vārdu, vienu teikumu vai arī izvēlēties neatbildēt.</p>
-        </article>
+    <section id="instruction" class="card instruction" aria-labelledby="instruction-title">
+      <div class="instruction-intro">
+        <div>
+          <h2 id="instruction-title">Kā izmantot refleksijas kartītes</h2>
+          <p>Kartītes palīdz jauniešiem pārdomāt, kā viņi jutās tikšanās laikā, ko pamanīja par sevi un ko vēlas paņemt līdzi no šīs pieredzes. Tās var izmantot tikšanās vai programmas noslēgumā.</p>
+        </div>
+        <p class="instruction-reminder">Dalīšanās ir brīvprātīga. Ikviens var izvēlēties citu jautājumu vai neatbildēt.</p>
+      </div>
+      <details name="instruction-mode">
+        <summary>Darbam grupā</summary>
+        <ol>
+          <li><strong>Izvēlieties, kā atbildēsiet.</strong> Varat atvērt vienu kopīgu jautājumu visai grupai vai ļaut katram jaunietim pēc kārtas atvērt savu kartīti.</li>
+          <li><strong>Dodiet brīdi pārdomām.</strong> Nolasiet jautājumu un aiciniet dalīties tos, kuri vēlas. Var atbildēt ar vienu vārdu, īsu teikumu vai pastāstīt vairāk.</li>
+          <li><strong>Uzklausiet cits citu.</strong> Ja dalībnieks vēlas izlaist savu kārtu vai izvēlēties citu jautājumu, ļaujiet viņam to darīt. Noslēgumā varat aicināt katru, kurš vēlas, pateikt vienu lietu, ko viņš paņems līdzi no šīs tikšanās.</li>
+        </ol>
+      </details>
+      <details name="instruction-mode">
+        <summary>Individuālam darbam ar jaunieti</summary>
+        <ol>
+          <li><strong>Aicini jaunieti izvēlēties jautājumu.</strong> Viņš var pāršķirt kartītes un apstāties pie jautājuma, kas viņu uzrunā, vai nospiest <strong>“Sajaukt kārtis”</strong> un pēc tam atvērt pirmo jautājumu.</li>
+          <li><strong>Dod laiku atbildei.</strong> Ja jaunietis vēlas, viņš var atbildēt skaļi, pierakstīt atbildi sev vai vienkārši to pārdomāt. Ja jautājums neuzrunā, var izvēlēties nākamo.</li>
+          <li><strong>Turpini sarunu, ja jaunietis to vēlas.</strong> Vari pajautāt “Kas tev šajā pieredzē bija svarīgs?” vai “Ko tu gribētu pamēģināt nākamajā reizē?”</li>
+        </ol>
       </details>
     </section>
 

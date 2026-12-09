@@ -87,7 +87,7 @@ shuffle.addEventListener('click', () => {
     [order[index], order[other]] = [order[other], order[index]];
   }
   position = 0;
-  instruction.querySelector('details').open = false;
+  instruction.querySelectorAll('details').forEach(section => { section.open = false; });
   render();
   announcement.textContent = 'Kārtis sajauktas. ' + counter.textContent;
 });
