@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efeee6">
+  <title>Refleksijas kartītes | Mentor Latvia</title>
+  <meta name="description" content="Mentor Latvia refleksijas kartītes jauniešu noslēguma nodarbībai.">
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="brand" src="mentor-latvia.png" alt="Mentor Latvia" width="213" height="57">
+      <button id="shuffle" class="shuffle" type="button" disabled>Sajaukt kārtis</button>
+    </header>
+
+    <h1>Refleksijas kartītes</h1>
+    <div class="status">
+      <span id="counter">Instrukcija · 29 jautājumi</span>
+      <progress id="progress" max="29" value="0" aria-label="Izspēles progress"></progress>
+    </div>
+    <nav aria-label="Kāršu pārslēgšana">
+      <button id="previous" type="button" disabled>Iepriekšējā</button>
+      <button id="next" type="button" disabled>Nākamā kārts</button>
+    </nav>
+    <p id="announcement" class="visually-hidden" role="status" aria-atomic="true"></p>
+
+    <section id="instruction" aria-label="Spēles instrukcija">
+      <img class="card instruction-image" src="instruction.png" alt="" width="776" height="1100">
+      <details>
+        <summary>Lasīt instrukciju lielākā tekstā</summary>
+        <article class="card instruction-text">
+          <h2>Kā izmantot “Refleksijas kartītes”</h2>
+          <p>Kartītes paredzētas noslēguma nodarbībai, lai jauniešiem būtu iespēja vieglā un strukturētā veidā pārdomāt programmā iegūto pieredzi. Savukārt mentoriem tās palīdzēs drošā veidā noslēgt programmu.</p>
+          <h3>Kartīšu izmantošanas veidi</h3>
+          <ol>
+            <li><strong>Individuālā refleksija</strong><br>Katrs jaunietis izvelk vienu kartīti un, ja vēlas, īsi atbild uz jautājumu.</li>
+            <li><strong>Kopīgais jautājums</strong><br>Grupa atbild uz vienu kopīgu jautājumu, kuru izvēlas mentors vai kāds no jauniešiem, izvelkot kartīti.</li>
+            <li><strong>Brīvā izvēle</strong><br>Kartītes tiek izliktas redzamā vietā, un katrs jaunietis izvēlas jautājumu, kas viņu konkrētajā brīdī uzrunā visvairāk.</li>
+            <li><strong>Simboliskā refleksija</strong><br>Ja jaunietim grūti formulēt domas vārdos, aicini izmantot simboliskos jautājumus (laikapstākļi, krāsa, priekšmets, vārds).</li>
+          </ol>
+          <p class="reminder"><strong>Atceries! Dalīšanās ir brīvprātīga.</strong><br>Jaunietis var atbildēt ar vienu vārdu, vienu teikumu vai arī izvēlēties neatbildēt.</p>
+        </article>
+      </details>
+    </section>
+
+    <figure id="question" hidden>
+      <img id="question-image" class="card" width="762" height="1080" alt="">
+      <p id="question-fallback" class="card question-fallback" hidden></p>
+    </figure>
+    <noscript><p>Ieslēdz JavaScript, lai pārslēgtu un sajauktu kārtis.</p></noscript>
+  </main>
+</body>
+</html>
