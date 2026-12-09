@@ -6,20 +6,26 @@
   <meta name="theme-color" content="#efeee6">
   <title>Refleksijas kartītes | Mentor Latvia</title>
   <meta name="description" content="Mentor Latvia refleksijas kartītes jauniešu noslēguma nodarbībai.">
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="game.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="game.js?v=4" defer></script>
 </head>
 <body>
   <main>
     <header>
       <img class="brand" src="mentor-latvia.png" alt="Mentor Latvia" width="213" height="57">
-      <button id="shuffle" class="shuffle" type="button" disabled>Sajaukt kārtis</button>
+      <div class="header-actions">
+        <button id="open-instruction" type="button" aria-haspopup="dialog" aria-controls="instruction" disabled>Instrukcija</button>
+        <button id="shuffle" class="shuffle" type="button" disabled>Sajaukt kārtis</button>
+      </div>
     </header>
 
     <h1>Refleksijas kartītes</h1>
     <p id="announcement" class="visually-hidden" role="status" aria-atomic="true"></p>
 
-    <section id="instruction" class="card instruction" aria-labelledby="instruction-title">
+    <dialog id="instruction" class="instruction" aria-labelledby="instruction-title">
+      <form class="instruction-close" method="dialog">
+        <button type="submit" autofocus>Aizvērt</button>
+      </form>
       <div class="instruction-intro">
         <div>
           <h2 id="instruction-title">Kā izmantot refleksijas kartītes</h2>
@@ -43,15 +49,15 @@
           <li><strong>Turpini sarunu, ja jaunietis to vēlas.</strong> Vari pajautāt “Kas tev šajā pieredzē bija svarīgs?” vai “Ko tu gribētu pamēģināt nākamajā reizē?”</li>
         </ol>
       </details>
-    </section>
+    </dialog>
 
     <figure id="question" hidden>
       <img id="question-image" class="card" width="762" height="1080" alt="">
       <p id="question-fallback" class="card question-fallback" hidden></p>
     </figure>
     <div class="status">
-      <span id="counter">Instrukcija · 27 jautājumi</span>
-      <progress id="progress" max="27" value="0" aria-label="Izspēles progress"></progress>
+      <span id="counter">1 / 27</span>
+      <progress id="progress" max="27" value="1" aria-label="Izspēles progress"></progress>
     </div>
     <nav aria-label="Kāršu pārslēgšana">
       <button id="previous" type="button" disabled>Iepriekšējā</button>

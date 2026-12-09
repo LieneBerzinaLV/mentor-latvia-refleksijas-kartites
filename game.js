@@ -29,6 +29,7 @@ const cards = [
 ];
 
 const instruction = document.querySelector('#instruction');
+const openInstruction = document.querySelector('#open-instruction');
 const question = document.querySelector('#question');
 const image = document.querySelector('#question-image');
 const fallback = document.querySelector('#question-fallback');
@@ -40,30 +41,21 @@ const next = document.querySelector('#next');
 const shuffle = document.querySelector('#shuffle');
 
 let order = cards.slice();
-let position = 0;
+let position = 1;
 
 function render() {
-  const atInstruction = position === 0;
-  instruction.hidden = !atInstruction;
-  question.hidden = atInstruction;
-  previous.disabled = atInstruction;
+  const [filename, questionText] = order[position - 1];
+  question.hidden = false;
+  previous.disabled = position === 1;
   next.disabled = position === order.length;
   progress.value = position;
-  counter.textContent = atInstruction
-    ? `Instrukcija · ${order.length} jautājumi`
-    : `${position} / ${order.length}`;
-
-  if (!atInstruction) {
-    const [filename, questionText] = order[position - 1];
-    image.alt = questionText;
-    image.hidden = false;
-    fallback.hidden = true;
-    fallback.textContent = questionText;
-    image.src = filename;
-    announcement.textContent = `${counter.textContent}. ${questionText}`;
-  } else {
-    announcement.textContent = counter.textContent;
-  }
+  counter.textContent = `${position} / ${order.length}`;
+  image.alt = questionText;
+  image.hidden = false;
+  fallback.hidden = true;
+  fallback.textContent = questionText;
+  image.src = filename;
+  announcement.textContent = `${counter.textContent}. ${questionText}`;
 }
 
 image.addEventListener('error', () => {
@@ -86,11 +78,12 @@ shuffle.addEventListener('click', () => {
     const other = Math.floor(Math.random() * (index + 1));
     [order[index], order[other]] = [order[other], order[index]];
   }
-  position = 0;
-  instruction.querySelectorAll('details').forEach(section => { section.open = false; });
+  position = 1;
   render();
   announcement.textContent = 'Kārtis sajauktas. ' + counter.textContent;
 });
 
+openInstruction.addEventListener('click', () => instruction.showModal());
+openInstruction.disabled = false;
 shuffle.disabled = false;
 render();
