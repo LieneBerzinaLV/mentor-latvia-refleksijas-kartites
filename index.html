@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#efeee6">
   <title>Refleksijas kartītes | Mentor Latvia</title>
   <meta name="description" content="Mentor Latvia refleksijas kartītes jauniešu noslēguma nodarbībai.">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script src="game.js?v=2" defer></script>
 </head>
 <body>
@@ -17,10 +17,6 @@
     </header>
 
     <h1>Refleksijas kartītes</h1>
-    <div class="status">
-      <span id="counter">Instrukcija · 27 jautājumi</span>
-      <progress id="progress" max="27" value="0" aria-label="Izspēles progress"></progress>
-    </div>
     <p id="announcement" class="visually-hidden" role="status" aria-atomic="true"></p>
 
     <section id="instruction" aria-label="Spēles instrukcija">
@@ -46,6 +42,10 @@
       <img id="question-image" class="card" width="762" height="1080" alt="">
       <p id="question-fallback" class="card question-fallback" hidden></p>
     </figure>
+    <div class="status">
+      <span id="counter">Instrukcija · 27 jautājumi</span>
+      <progress id="progress" max="27" value="0" aria-label="Izspēles progress"></progress>
+    </div>
     <nav aria-label="Kāršu pārslēgšana">
       <button id="previous" type="button" disabled>Iepriekšējā</button>
       <button id="next" type="button" disabled>Nākamā kārts</button>
